@@ -7,7 +7,7 @@ wo Räume leer, aber warm sind. Teile je Sensor: rund 25 € (Richtpreise).
 
 | Datei | Inhalt |
 |---|---|
-| [Einkaufsliste_Klimasensor.pdf](Einkaufsliste_Klimasensor.pdf) | Bauteile, Richtpreise, Sicherheitshinweise |
+| [Einkaufsliste.pdf](Einkaufsliste.pdf) | Bauteile, Richtpreise, Sicherheitshinweise |
 | [Schaltplan.pdf](Schaltplan.pdf) | Schaltplan des Prototyps |
 | [Quellen.pdf](Quellen.pdf) | Quellen, Fundstellen, Lizenzen |
 | [Belege.pdf](Belege.pdf) | jede Aussage im Video mit Beleg und Zeitmarke |
