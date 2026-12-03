@@ -1,6 +1,6 @@
 # Low-Cost Klima-Temperatur-Sensor
 
-Unterlagen zum Video der Handprint-Challenge · Gruppe BETA_1 · Version 5.0 · Stand 03.12.2026
+Unterlagen zum Video der Handprint-Challenge · Gruppe BETA_1 · Version 7.0 · Stand 03.12.2026
 
 Ein selbst gebauter Sensor mit ESP8266 misst die Temperatur und sendet sie per WLAN. So wird sichtbar,
 wo Räume leer, aber warm sind. Teile je Sensor: rund 25 € (Richtpreise).
